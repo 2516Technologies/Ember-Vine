@@ -21,6 +21,7 @@ export default function Layout() {
     { to: '/heat-guide', label: 'Heat Guide' },
     { to: '/subscriptions', label: 'Subscriptions' },
     { to: '/wholesale', label: 'Wholesale' },
+    { to: '/masterclass', label: 'Masterclass' },
     ...(session ? [{ to: '/account', label: 'My Account' }] : []),
     ...(role === 'admin' ? [{ to: '/admin', label: 'Admin' }] : []),
   ];
@@ -133,6 +134,7 @@ export default function Layout() {
             <Link to="/heat-guide" className="hover:text-orange-400 transition-colors">Heat Guide</Link>
             <Link to="/subscriptions" className="hover:text-orange-400 transition-colors">Subscriptions</Link>
             <Link to="/wholesale" className="hover:text-orange-400 transition-colors">Wholesale</Link>
+            <Link to="/masterclass" className="hover:text-orange-400 transition-colors">Masterclass</Link>
           </nav>
         </div>
       </footer>

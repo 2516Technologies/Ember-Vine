@@ -16,6 +16,7 @@ import Account from '@/pages/Account';
 import Subscriptions from '@/pages/Subscriptions';
 import Wholesale from '@/pages/Wholesale';
 import Admin from '@/pages/Admin';
+import Masterclass from '@/pages/Masterclass';
 
 export default function App() {
   const { ready } = useAuth();
@@ -38,6 +39,7 @@ export default function App() {
         <Route path="/subscriptions" element={<Subscriptions />} />
         <Route path="/wholesale" element={<RequireAuth><Wholesale /></RequireAuth>} />
         <Route path="/admin" element={<RequireAdmin><Admin /></RequireAdmin>} />
+        <Route path="/masterclass" element={<Masterclass />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
