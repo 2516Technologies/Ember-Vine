@@ -45,6 +45,15 @@ const bigIdea = [
 export default function Masterclass() {
   return (
     <div className="max-w-4xl mx-auto">
+      <p className="mb-5">
+        <a
+          href="https://www.2516technologies.com/masterclass/"
+          style={{ display: 'inline-block', background: '#b5654a', color: '#fff', borderRadius: 6, padding: '8px 16px', font: '600 14px/20px Inter, system-ui, sans-serif' }}
+        >
+          &larr; Back to Hub
+        </a>
+      </p>
+
       <header className="text-center mb-8">
         <p className="text-sm font-semibold uppercase tracking-widest text-orange-400 mb-3">Masterclass recording</p>
         <h1 className="text-3xl sm:text-4xl font-display font-semibold mb-4">Small Business Infrastructure: DIY Masterclass</h1>
