@@ -210,7 +210,7 @@ function ApprovedPanel({ account }: { account: WholesaleAccount }) {
       else setPrices((pricesRes.data as WholesalePriceList[]) ?? []);
       if (!tierRes.error) setTierInfo(tierRes.data ?? null);
       if (!settingsRes.error && settingsRes.data && settingsRes.data.length >= 2) {
-        const map = Object.fromEntries(settingsRes.data.map((s) => [s.setting, Number(s.value)]));
+        const map = Object.fromEntries(settingsRes.data.map((s: { setting: string; value: number }) => [s.setting, Number(s.value)]));
         setSettings({ freight: map.wholesale_freight, threshold: map.wholesale_free_freight_threshold });
       }
       if (!ordersRes.error) setPastOrders((ordersRes.data as Order[]) ?? []);

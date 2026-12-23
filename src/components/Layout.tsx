@@ -84,9 +84,6 @@ export default function Layout() {
                 <Link to="/login" className="btn-secondary !py-1.5">
                   Log in
                 </Link>
-                <Link to="/signup" className="btn-primary !py-1.5">
-                  Sign up
-                </Link>
               </div>
             )}
             <button
@@ -114,7 +111,6 @@ export default function Layout() {
             ) : (
               <div className="flex gap-2 mt-2">
                 <Link to="/login" className="btn-secondary flex-1">Log in</Link>
-                <Link to="/signup" className="btn-primary flex-1">Sign up</Link>
               </div>
             )}
           </div>

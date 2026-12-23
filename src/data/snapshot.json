@@ -1,0 +1,2835 @@
+{
+ "products": [
+  {
+   "sku": "EV-CJ-5",
+   "name": "Citrus Jalapeño",
+   "flavor_profile": "Bright citrus, fresh green pepper, light garlic",
+   "heat_level": "Mild",
+   "heat_rank": 1,
+   "scoville_min": 2500,
+   "scoville_max": 5000,
+   "price_usd": 9.5,
+   "size_oz": 5,
+   "description": "Everyday sauce. Bright lime and cilantro lift classic jalapeño. Great on tacos, eggs, grilled chicken.",
+   "image_original": "Citrus Jalapeno.jpg",
+   "image_path": "products/citrus-jalapeno.jpg",
+   "in_stock": true,
+   "active": true
+  },
+  {
+   "sku": "EV-SC-5",
+   "name": "Smoked Chipotle",
+   "flavor_profile": "Deep smoke, earthy, mild sweetness",
+   "heat_level": "Medium",
+   "heat_rank": 2,
+   "scoville_min": 5000,
+   "scoville_max": 10000,
+   "price_usd": 10.5,
+   "size_oz": 5,
+   "description": "Slow-smoked chipotles with a touch of brown sugar and garlic. Perfect for BBQ, chili, or roasted vegetables.",
+   "image_original": "Smoked Chipotle.jpg",
+   "image_path": "products/smoked-chipotle.jpg",
+   "in_stock": true,
+   "active": true
+  },
+  {
+   "sku": "EV-MH-5",
+   "name": "Mango Habanero",
+   "flavor_profile": "Sweet mango, tropical fruit, floral heat",
+   "heat_level": "Medium-Hot",
+   "heat_rank": 3,
+   "scoville_min": 50000,
+   "scoville_max": 100000,
+   "price_usd": 11,
+   "size_oz": 5,
+   "description": "Sweet heat balance. Ripe mango rounds the habanero burn. Excellent with seafood, pork, or mango salsa.",
+   "image_original": "Mango Habanero.jpg",
+   "image_path": "products/mango-habanero.jpg",
+   "in_stock": true,
+   "active": true
+  },
+  {
+   "sku": "EV-YB-5",
+   "name": "Yellow Bird",
+   "flavor_profile": "Fruity, floral, bright Caribbean heat",
+   "heat_level": "Hot",
+   "heat_rank": 4,
+   "scoville_min": 100000,
+   "scoville_max": 350000,
+   "price_usd": 12,
+   "size_oz": 5,
+   "description": "Classic Caribbean-style with Scotch bonnet, mustard, and allspice. Ideal for jerk chicken, rice & peas, or seafood.",
+   "image_original": "Yellow Bird.jpg",
+   "image_path": "products/yellow-bird.jpg",
+   "in_stock": true,
+   "active": true
+  },
+  {
+   "sku": "EV-GG-5",
+   "name": "Ghost Garlic",
+   "flavor_profile": "Intense garlic, sharp upfront heat, lingering burn",
+   "heat_level": "Hot",
+   "heat_rank": 5,
+   "scoville_min": 800000,
+   "scoville_max": 1000000,
+   "price_usd": 13.5,
+   "size_oz": 5,
+   "description": "Ghost pepper + roasted garlic. Serious heat with savory depth. Use sparingly on wings, stir-fries, or pizza.",
+   "image_original": "Ghost Garlic.jpg",
+   "image_path": "products/ghost-garlic.jpg",
+   "in_stock": true,
+   "active": true
+  },
+  {
+   "sku": "EV-RC-5",
+   "name": "Reaper Chocolate",
+   "flavor_profile": "Dark chocolate, dried fruit, extreme heat",
+   "heat_level": "Extreme",
+   "heat_rank": 6,
+   "scoville_min": 1500000,
+   "scoville_max": 2200000,
+   "price_usd": 15,
+   "size_oz": 5,
+   "description": "Carolina Reaper infused with dark cacao and a hint of cherry. For heat seekers only. One drop goes a long way.",
+   "image_original": "Reaper Chocolate.jpg",
+   "image_path": "products/reaper-chocolate.jpg",
+   "in_stock": true,
+   "active": true
+  }
+ ],
+ "ingredients": [
+  {
+   "ingredient_id": "ING-001",
+   "name": "Jalapeño peppers",
+   "category": "Pepper"
+  },
+  {
+   "ingredient_id": "ING-002",
+   "name": "Habanero peppers",
+   "category": "Pepper"
+  },
+  {
+   "ingredient_id": "ING-003",
+   "name": "Chipotle peppers (smoked jalapeño)",
+   "category": "Pepper"
+  },
+  {
+   "ingredient_id": "ING-004",
+   "name": "Ghost pepper (Bhut Jolokia)",
+   "category": "Pepper"
+  },
+  {
+   "ingredient_id": "ING-005",
+   "name": "Carolina Reaper peppers",
+   "category": "Pepper"
+  },
+  {
+   "ingredient_id": "ING-006",
+   "name": "Scotch bonnet peppers",
+   "category": "Pepper"
+  },
+  {
+   "ingredient_id": "ING-007",
+   "name": "Mango",
+   "category": "Fruit"
+  },
+  {
+   "ingredient_id": "ING-008",
+   "name": "Lime juice",
+   "category": "Fruit"
+  },
+  {
+   "ingredient_id": "ING-009",
+   "name": "Dried cherries",
+   "category": "Fruit"
+  },
+  {
+   "ingredient_id": "ING-010",
+   "name": "Garlic",
+   "category": "Vegetable"
+  },
+  {
+   "ingredient_id": "ING-011",
+   "name": "Roasted garlic",
+   "category": "Vegetable"
+  },
+  {
+   "ingredient_id": "ING-012",
+   "name": "Carrot",
+   "category": "Vegetable"
+  },
+  {
+   "ingredient_id": "ING-013",
+   "name": "Onion",
+   "category": "Vegetable"
+  },
+  {
+   "ingredient_id": "ING-014",
+   "name": "Cilantro",
+   "category": "Herb"
+  },
+  {
+   "ingredient_id": "ING-015",
+   "name": "Ginger",
+   "category": "Spice"
+  },
+  {
+   "ingredient_id": "ING-016",
+   "name": "Tomato paste",
+   "category": "Vegetable"
+  },
+  {
+   "ingredient_id": "ING-017",
+   "name": "Distilled white vinegar",
+   "category": "Acid"
+  },
+  {
+   "ingredient_id": "ING-018",
+   "name": "Apple cider vinegar",
+   "category": "Acid"
+  },
+  {
+   "ingredient_id": "ING-019",
+   "name": "Water",
+   "category": "Base"
+  },
+  {
+   "ingredient_id": "ING-020",
+   "name": "Salt",
+   "category": "Seasoning"
+  },
+  {
+   "ingredient_id": "ING-021",
+   "name": "Brown sugar",
+   "category": "Sweetener"
+  },
+  {
+   "ingredient_id": "ING-022",
+   "name": "Cane sugar",
+   "category": "Sweetener"
+  },
+  {
+   "ingredient_id": "ING-023",
+   "name": "Smoked paprika",
+   "category": "Spice"
+  },
+  {
+   "ingredient_id": "ING-024",
+   "name": "Allspice",
+   "category": "Spice"
+  },
+  {
+   "ingredient_id": "ING-025",
+   "name": "Yellow mustard seed",
+   "category": "Spice"
+  },
+  {
+   "ingredient_id": "ING-026",
+   "name": "Turmeric",
+   "category": "Spice"
+  },
+  {
+   "ingredient_id": "ING-027",
+   "name": "Unsweetened cacao powder",
+   "category": "Flavor"
+  }
+ ],
+ "product_ingredients": [
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 1,
+   "ingredient_id": "ING-001"
+  },
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 2,
+   "ingredient_id": "ING-017"
+  },
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 3,
+   "ingredient_id": "ING-008"
+  },
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 4,
+   "ingredient_id": "ING-014"
+  },
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 5,
+   "ingredient_id": "ING-010"
+  },
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 6,
+   "ingredient_id": "ING-019"
+  },
+  {
+   "sku": "EV-CJ-5",
+   "sort_order": 7,
+   "ingredient_id": "ING-020"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 1,
+   "ingredient_id": "ING-003"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 2,
+   "ingredient_id": "ING-016"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 3,
+   "ingredient_id": "ING-018"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 4,
+   "ingredient_id": "ING-019"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 5,
+   "ingredient_id": "ING-021"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 6,
+   "ingredient_id": "ING-010"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 7,
+   "ingredient_id": "ING-023"
+  },
+  {
+   "sku": "EV-SC-5",
+   "sort_order": 8,
+   "ingredient_id": "ING-020"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 1,
+   "ingredient_id": "ING-007"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 2,
+   "ingredient_id": "ING-002"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 3,
+   "ingredient_id": "ING-018"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 4,
+   "ingredient_id": "ING-012"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 5,
+   "ingredient_id": "ING-008"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 6,
+   "ingredient_id": "ING-010"
+  },
+  {
+   "sku": "EV-MH-5",
+   "sort_order": 7,
+   "ingredient_id": "ING-020"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 1,
+   "ingredient_id": "ING-006"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 2,
+   "ingredient_id": "ING-017"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 3,
+   "ingredient_id": "ING-025"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 4,
+   "ingredient_id": "ING-013"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 5,
+   "ingredient_id": "ING-008"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 6,
+   "ingredient_id": "ING-015"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 7,
+   "ingredient_id": "ING-024"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 8,
+   "ingredient_id": "ING-026"
+  },
+  {
+   "sku": "EV-YB-5",
+   "sort_order": 9,
+   "ingredient_id": "ING-020"
+  },
+  {
+   "sku": "EV-GG-5",
+   "sort_order": 1,
+   "ingredient_id": "ING-004"
+  },
+  {
+   "sku": "EV-GG-5",
+   "sort_order": 2,
+   "ingredient_id": "ING-017"
+  },
+  {
+   "sku": "EV-GG-5",
+   "sort_order": 3,
+   "ingredient_id": "ING-011"
+  },
+  {
+   "sku": "EV-GG-5",
+   "sort_order": 4,
+   "ingredient_id": "ING-012"
+  },
+  {
+   "sku": "EV-GG-5",
+   "sort_order": 5,
+   "ingredient_id": "ING-019"
+  },
+  {
+   "sku": "EV-GG-5",
+   "sort_order": 6,
+   "ingredient_id": "ING-020"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 1,
+   "ingredient_id": "ING-005"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 2,
+   "ingredient_id": "ING-018"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 3,
+   "ingredient_id": "ING-009"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 4,
+   "ingredient_id": "ING-027"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 5,
+   "ingredient_id": "ING-022"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 6,
+   "ingredient_id": "ING-019"
+  },
+  {
+   "sku": "EV-RC-5",
+   "sort_order": 7,
+   "ingredient_id": "ING-020"
+  }
+ ],
+ "allergens": [
+  {
+   "allergen_id": "ALG-01",
+   "name": "Milk",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-02",
+   "name": "Eggs",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-03",
+   "name": "Fish",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-04",
+   "name": "Crustacean shellfish",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-05",
+   "name": "Tree nuts",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-06",
+   "name": "Peanuts",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-07",
+   "name": "Wheat",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-08",
+   "name": "Soybeans",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-09",
+   "name": "Sesame",
+   "us_major_allergen": "Yes",
+   "note": "US major allergen"
+  },
+  {
+   "allergen_id": "ALG-10",
+   "name": "Mustard",
+   "us_major_allergen": "No",
+   "note": "Not a US major allergen, but required to be declared in Canada and the EU; disclosed here for transparency"
+  }
+ ],
+ "product_allergens": [
+  {
+   "sku": "EV-YB-5",
+   "allergen_id": "ALG-10",
+   "relationship": "contains"
+  }
+ ],
+ "batches": [
+  {
+   "batch_code": "CJ-260811",
+   "sku": "EV-CJ-5",
+   "produced_on": "2026-08-11",
+   "bottles_made": 600,
+   "best_by": "2028-02-11",
+   "status": "released"
+  },
+  {
+   "batch_code": "CJ-261020",
+   "sku": "EV-CJ-5",
+   "produced_on": "2026-10-20",
+   "bottles_made": 720,
+   "best_by": "2028-04-20",
+   "status": "released"
+  },
+  {
+   "batch_code": "SC-260825",
+   "sku": "EV-SC-5",
+   "produced_on": "2026-08-25",
+   "bottles_made": 480,
+   "best_by": "2028-02-25",
+   "status": "released"
+  },
+  {
+   "batch_code": "SC-261103",
+   "sku": "EV-SC-5",
+   "produced_on": "2026-11-03",
+   "bottles_made": 480,
+   "best_by": "2028-05-03",
+   "status": "released"
+  },
+  {
+   "batch_code": "MH-260804",
+   "sku": "EV-MH-5",
+   "produced_on": "2026-08-04",
+   "bottles_made": 720,
+   "best_by": "2028-02-04",
+   "status": "released"
+  },
+  {
+   "batch_code": "MH-260922",
+   "sku": "EV-MH-5",
+   "produced_on": "2026-09-22",
+   "bottles_made": 720,
+   "best_by": "2028-03-22",
+   "status": "released"
+  },
+  {
+   "batch_code": "MH-261117",
+   "sku": "EV-MH-5",
+   "produced_on": "2026-11-17",
+   "bottles_made": 600,
+   "best_by": "2028-05-17",
+   "status": "released"
+  },
+  {
+   "batch_code": "YB-260908",
+   "sku": "EV-YB-5",
+   "produced_on": "2026-09-08",
+   "bottles_made": 360,
+   "best_by": "2028-03-08",
+   "status": "released"
+  },
+  {
+   "batch_code": "YB-261110",
+   "sku": "EV-YB-5",
+   "produced_on": "2026-11-10",
+   "bottles_made": 360,
+   "best_by": "2028-05-10",
+   "status": "released"
+  },
+  {
+   "batch_code": "GG-260915",
+   "sku": "EV-GG-5",
+   "produced_on": "2026-09-15",
+   "bottles_made": 300,
+   "best_by": "2028-03-15",
+   "status": "released"
+  },
+  {
+   "batch_code": "GG-261201",
+   "sku": "EV-GG-5",
+   "produced_on": "2026-12-01",
+   "bottles_made": 300,
+   "best_by": "2028-06-01",
+   "status": "in production"
+  },
+  {
+   "batch_code": "RC-261006",
+   "sku": "EV-RC-5",
+   "produced_on": "2026-10-06",
+   "bottles_made": 240,
+   "best_by": "2028-04-06",
+   "status": "released"
+  },
+  {
+   "batch_code": "RC-261124",
+   "sku": "EV-RC-5",
+   "produced_on": "2026-11-24",
+   "bottles_made": 240,
+   "best_by": "2028-05-24",
+   "status": "released"
+  }
+ ],
+ "inventory": [
+  {
+   "sku": "EV-CJ-5",
+   "on_hand_units": 412,
+   "reorder_point": 150,
+   "last_counted": "2026-12-01",
+   "shelf_location": "Shelf A1"
+  },
+  {
+   "sku": "EV-SC-5",
+   "on_hand_units": 268,
+   "reorder_point": 120,
+   "last_counted": "2026-12-01",
+   "shelf_location": "Shelf A2"
+  },
+  {
+   "sku": "EV-MH-5",
+   "on_hand_units": 533,
+   "reorder_point": 200,
+   "last_counted": "2026-12-01",
+   "shelf_location": "Shelf B1"
+  },
+  {
+   "sku": "EV-YB-5",
+   "on_hand_units": 187,
+   "reorder_point": 100,
+   "last_counted": "2026-12-01",
+   "shelf_location": "Shelf B2"
+  },
+  {
+   "sku": "EV-GG-5",
+   "on_hand_units": 96,
+   "reorder_point": 100,
+   "last_counted": "2026-12-01",
+   "shelf_location": "Shelf C1"
+  },
+  {
+   "sku": "EV-RC-5",
+   "on_hand_units": 141,
+   "reorder_point": 80,
+   "last_counted": "2026-12-01",
+   "shelf_location": "Shelf C2"
+  }
+ ],
+ "settings": [
+  {
+   "setting": "retail_free_shipping_threshold",
+   "value": 40,
+   "note": "Retail orders at or above this subtotal ship free"
+  },
+  {
+   "setting": "retail_flat_shipping",
+   "value": 5.95,
+   "note": "Retail shipping below the threshold"
+  },
+  {
+   "setting": "wholesale_free_freight_threshold",
+   "value": 150,
+   "note": "Wholesale orders at or above this subtotal ship free"
+  },
+  {
+   "setting": "wholesale_freight",
+   "value": 18,
+   "note": "Wholesale freight below the threshold"
+  },
+  {
+   "setting": "shelf_life_months",
+   "value": 18,
+   "note": "Assumed shelf life used for best_by on batches (notional)"
+  }
+ ],
+ "wholesale_tiers": [
+  {
+   "tier": "Restaurant",
+   "discount_pct": 0.4,
+   "min_units": 12
+  },
+  {
+   "tier": "Shop",
+   "discount_pct": 0.5,
+   "min_units": 24
+  }
+ ],
+ "wholesale_price_list": [
+  {
+   "sku": "EV-CJ-5",
+   "tier": "Restaurant",
+   "wholesale_price_usd": 5.7
+  },
+  {
+   "sku": "EV-CJ-5",
+   "tier": "Shop",
+   "wholesale_price_usd": 4.75
+  },
+  {
+   "sku": "EV-SC-5",
+   "tier": "Restaurant",
+   "wholesale_price_usd": 6.3
+  },
+  {
+   "sku": "EV-SC-5",
+   "tier": "Shop",
+   "wholesale_price_usd": 5.25
+  },
+  {
+   "sku": "EV-MH-5",
+   "tier": "Restaurant",
+   "wholesale_price_usd": 6.6
+  },
+  {
+   "sku": "EV-MH-5",
+   "tier": "Shop",
+   "wholesale_price_usd": 5.5
+  },
+  {
+   "sku": "EV-YB-5",
+   "tier": "Restaurant",
+   "wholesale_price_usd": 7.2
+  },
+  {
+   "sku": "EV-YB-5",
+   "tier": "Shop",
+   "wholesale_price_usd": 6
+  },
+  {
+   "sku": "EV-GG-5",
+   "tier": "Restaurant",
+   "wholesale_price_usd": 8.1
+  },
+  {
+   "sku": "EV-GG-5",
+   "tier": "Shop",
+   "wholesale_price_usd": 6.75
+  },
+  {
+   "sku": "EV-RC-5",
+   "tier": "Restaurant",
+   "wholesale_price_usd": 9
+  },
+  {
+   "sku": "EV-RC-5",
+   "tier": "Shop",
+   "wholesale_price_usd": 7.5
+  }
+ ],
+ "subscription_plans": [
+  {
+   "plan_id": "PLAN-01",
+   "name": "Starter Trio",
+   "description": "One bottle each of Citrus Jalapeño, Smoked Chipotle and Mango Habanero, shipped monthly",
+   "price_usd": 28,
+   "interval_months": 1,
+   "bottles": 3
+  },
+  {
+   "plan_id": "PLAN-02",
+   "name": "Heat Seeker Trio",
+   "description": "One bottle each of Yellow Bird, Ghost Garlic and Reaper Chocolate, shipped monthly",
+   "price_usd": 36,
+   "interval_months": 1,
+   "bottles": 3
+  }
+ ],
+ "subscription_plan_items": [
+  {
+   "plan_id": "PLAN-01",
+   "sku": "EV-CJ-5",
+   "quantity": 1
+  },
+  {
+   "plan_id": "PLAN-01",
+   "sku": "EV-SC-5",
+   "quantity": 1
+  },
+  {
+   "plan_id": "PLAN-01",
+   "sku": "EV-MH-5",
+   "quantity": 1
+  },
+  {
+   "plan_id": "PLAN-02",
+   "sku": "EV-YB-5",
+   "quantity": 1
+  },
+  {
+   "plan_id": "PLAN-02",
+   "sku": "EV-GG-5",
+   "quantity": 1
+  },
+  {
+   "plan_id": "PLAN-02",
+   "sku": "EV-RC-5",
+   "quantity": 1
+  }
+ ],
+ "customers": [
+  {
+   "city": "Raleigh",
+   "email": "maya.bishop@example.com",
+   "state": "NC",
+   "source": "Farmers market",
+   "last_name": "Bishop",
+   "created_at": "2026-11-06",
+   "first_name": "Maya",
+   "customer_id": "C-0001",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Providence",
+   "email": "daniel.alvarez@example.com",
+   "state": "RI",
+   "source": "Farmers market",
+   "last_name": "Alvarez",
+   "created_at": "2026-09-12",
+   "first_name": "Daniel",
+   "customer_id": "C-0002",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Raleigh",
+   "email": "priya.vasquez@example.com",
+   "state": "NC",
+   "source": "Newsletter",
+   "last_name": "Vasquez",
+   "created_at": "2026-10-16",
+   "first_name": "Priya",
+   "customer_id": "C-0003",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Minneapolis",
+   "email": "marcus.foster@example.com",
+   "state": "MN",
+   "source": "Referral",
+   "last_name": "Foster",
+   "created_at": "2026-09-07",
+   "first_name": "Marcus",
+   "customer_id": "C-0004",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Madison",
+   "email": "elena.nakamura@example.com",
+   "state": "WI",
+   "source": "Referral",
+   "last_name": "Nakamura",
+   "created_at": "2026-08-25",
+   "first_name": "Elena",
+   "customer_id": "C-0005",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Nashville",
+   "email": "tomas.jensen@example.com",
+   "state": "TN",
+   "source": "Newsletter",
+   "last_name": "Jensen",
+   "created_at": "2026-09-03",
+   "first_name": "Tomas",
+   "customer_id": "C-0006",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Asheville",
+   "email": "hannah.ellison@example.com",
+   "state": "NC",
+   "source": "Referral",
+   "last_name": "Ellison",
+   "created_at": "2026-08-27",
+   "first_name": "Hannah",
+   "customer_id": "C-0007",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Denver",
+   "email": "jamal.sandoval@example.com",
+   "state": "CO",
+   "source": "Instagram",
+   "last_name": "Sandoval",
+   "created_at": "2026-08-10",
+   "first_name": "Jamal",
+   "customer_id": "C-0008",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Providence",
+   "email": "sofia.hayes@example.com",
+   "state": "RI",
+   "source": "Instagram",
+   "last_name": "Hayes",
+   "created_at": "2026-10-19",
+   "first_name": "Sofia",
+   "customer_id": "C-0009",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Sacramento",
+   "email": "owen.patel@example.com",
+   "state": "CA",
+   "source": "Website search",
+   "last_name": "Patel",
+   "created_at": "2026-10-31",
+   "first_name": "Owen",
+   "customer_id": "C-0010",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Asheville",
+   "email": "aisha.zimmerman@example.com",
+   "state": "NC",
+   "source": "Instagram",
+   "last_name": "Zimmerman",
+   "created_at": "2026-10-18",
+   "first_name": "Aisha",
+   "customer_id": "C-0011",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Minneapolis",
+   "email": "liam.underwood@example.com",
+   "state": "MN",
+   "source": "Instagram",
+   "last_name": "Underwood",
+   "created_at": "2026-08-20",
+   "first_name": "Liam",
+   "customer_id": "C-0012",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Tucson",
+   "email": "camila.okafor@example.com",
+   "state": "AZ",
+   "source": "Website search",
+   "last_name": "Okafor",
+   "created_at": "2026-09-19",
+   "first_name": "Camila",
+   "customer_id": "C-0013",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Boise",
+   "email": "noah.abbott@example.com",
+   "state": "ID",
+   "source": "Farmers market",
+   "last_name": "Abbott",
+   "created_at": "2026-11-15",
+   "first_name": "Noah",
+   "customer_id": "C-0014",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Portland",
+   "email": "grace.whitaker@example.com",
+   "state": "OR",
+   "source": "Instagram",
+   "last_name": "Whitaker",
+   "created_at": "2026-07-25",
+   "first_name": "Grace",
+   "customer_id": "C-0015",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Denver",
+   "email": "mateo.yoon@example.com",
+   "state": "CO",
+   "source": "Instagram",
+   "last_name": "Yoon",
+   "created_at": "2026-09-02",
+   "first_name": "Mateo",
+   "customer_id": "C-0016",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Denver",
+   "email": "ruth.reyes@example.com",
+   "state": "CO",
+   "source": "Website search",
+   "last_name": "Reyes",
+   "created_at": "2026-07-28",
+   "first_name": "Ruth",
+   "customer_id": "C-0017",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Tucson",
+   "email": "andre.chen@example.com",
+   "state": "AZ",
+   "source": "Farmers market",
+   "last_name": "Chen",
+   "created_at": "2026-10-17",
+   "first_name": "Andre",
+   "customer_id": "C-0018",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Burlington",
+   "email": "leah.morales@example.com",
+   "state": "VT",
+   "source": "Referral",
+   "last_name": "Morales",
+   "created_at": "2026-08-06",
+   "first_name": "Leah",
+   "customer_id": "C-0019",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Nashville",
+   "email": "victor.brooks@example.com",
+   "state": "TN",
+   "source": "Newsletter",
+   "last_name": "Brooks",
+   "created_at": "2026-09-22",
+   "first_name": "Victor",
+   "customer_id": "C-0020",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Tucson",
+   "email": "nina.quinn@example.com",
+   "state": "AZ",
+   "source": "Farmers market",
+   "last_name": "Quinn",
+   "created_at": "2026-08-21",
+   "first_name": "Nina",
+   "customer_id": "C-0021",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Boise",
+   "email": "caleb.dawson@example.com",
+   "state": "ID",
+   "source": "Instagram",
+   "last_name": "Dawson",
+   "created_at": "2026-07-24",
+   "first_name": "Caleb",
+   "customer_id": "C-0022",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Nashville",
+   "email": "imani.gupta@example.com",
+   "state": "TN",
+   "source": "Newsletter",
+   "last_name": "Gupta",
+   "created_at": "2026-10-27",
+   "first_name": "Imani",
+   "customer_id": "C-0023",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Tucson",
+   "email": "felix.xu@example.com",
+   "state": "AZ",
+   "source": "Newsletter",
+   "last_name": "Xu",
+   "created_at": "2026-09-07",
+   "first_name": "Felix",
+   "customer_id": "C-0024",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Milwaukee",
+   "email": "rosa.lindqvist@example.com",
+   "state": "WI",
+   "source": "Website search",
+   "last_name": "Lindqvist",
+   "created_at": "2026-09-26",
+   "first_name": "Rosa",
+   "customer_id": "C-0025",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Sacramento",
+   "email": "theo.thompson@example.com",
+   "state": "CA",
+   "source": "Instagram",
+   "last_name": "Thompson",
+   "created_at": "2026-09-17",
+   "first_name": "Theo",
+   "customer_id": "C-0026",
+   "marketing_opt_in": true
+  },
+  {
+   "city": "Milwaukee",
+   "email": "lena.ibarra@example.com",
+   "state": "WI",
+   "source": "Instagram",
+   "last_name": "Ibarra",
+   "created_at": "2026-07-17",
+   "first_name": "Lena",
+   "customer_id": "C-0027",
+   "marketing_opt_in": false
+  },
+  {
+   "city": "Denver",
+   "email": "omar.kowalski@example.com",
+   "state": "CO",
+   "source": "Instagram",
+   "last_name": "Kowalski",
+   "created_at": "2026-09-14",
+   "first_name": "Omar",
+   "customer_id": "C-0028",
+   "marketing_opt_in": true
+  }
+ ],
+ "orders": [
+  {
+   "total": 16.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1001",
+   "shipping": 5.95,
+   "subtotal": 11,
+   "order_date": "2026-07-31",
+   "customer_id": "C-0022",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 142.2,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1002",
+   "shipping": 18,
+   "subtotal": 124.2,
+   "order_date": "2026-09-04",
+   "customer_id": null,
+   "wholesale_account_id": "W-001"
+  },
+  {
+   "total": 31.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1003",
+   "shipping": 5.95,
+   "subtotal": 25.5,
+   "order_date": "2026-09-05",
+   "customer_id": "C-0006",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 27.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1004",
+   "shipping": 5.95,
+   "subtotal": 22,
+   "order_date": "2026-09-06",
+   "customer_id": "C-0007",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 280.8,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1005",
+   "shipping": 0,
+   "subtotal": 280.8,
+   "order_date": "2026-09-10",
+   "customer_id": null,
+   "wholesale_account_id": "W-001"
+  },
+  {
+   "total": 30.45,
+   "status": "canceled",
+   "channel": "web",
+   "order_id": "EV-1006",
+   "shipping": 5.95,
+   "subtotal": 24.5,
+   "order_date": "2026-09-12",
+   "customer_id": "C-0017",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 208.8,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1007",
+   "shipping": 0,
+   "subtotal": 208.8,
+   "order_date": "2026-09-13",
+   "customer_id": null,
+   "wholesale_account_id": "W-003"
+  },
+  {
+   "total": 26.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1008",
+   "shipping": 5.95,
+   "subtotal": 21,
+   "order_date": "2026-09-16",
+   "customer_id": "C-0022",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 17.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1009",
+   "shipping": 5.95,
+   "subtotal": 12,
+   "order_date": "2026-09-18",
+   "customer_id": "C-0019",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 177,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1010",
+   "shipping": 0,
+   "subtotal": 177,
+   "order_date": "2026-09-19",
+   "customer_id": null,
+   "wholesale_account_id": "W-002"
+  },
+  {
+   "total": 28.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1011",
+   "shipping": 5.95,
+   "subtotal": 23,
+   "order_date": "2026-09-24",
+   "customer_id": "C-0013",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 63,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1012",
+   "shipping": 0,
+   "subtotal": 63,
+   "order_date": "2026-09-28",
+   "customer_id": "C-0007",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 174.6,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1013",
+   "shipping": 0,
+   "subtotal": 174.6,
+   "order_date": "2026-09-30",
+   "customer_id": null,
+   "wholesale_account_id": "W-003"
+  },
+  {
+   "total": 279,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1014",
+   "shipping": 0,
+   "subtotal": 279,
+   "order_date": "2026-10-01",
+   "customer_id": null,
+   "wholesale_account_id": "W-001"
+  },
+  {
+   "total": 16.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1015",
+   "shipping": 5.95,
+   "subtotal": 11,
+   "order_date": "2026-10-05",
+   "customer_id": "C-0024",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 35.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1016",
+   "shipping": 5.95,
+   "subtotal": 30,
+   "order_date": "2026-10-07",
+   "customer_id": "C-0019",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 20.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1017",
+   "shipping": 5.95,
+   "subtotal": 15,
+   "order_date": "2026-10-14",
+   "customer_id": "C-0016",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 30.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1018",
+   "shipping": 5.95,
+   "subtotal": 24.5,
+   "order_date": "2026-10-15",
+   "customer_id": "C-0019",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 235.8,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1019",
+   "shipping": 0,
+   "subtotal": 235.8,
+   "order_date": "2026-10-15",
+   "customer_id": null,
+   "wholesale_account_id": "W-003"
+  },
+  {
+   "total": 32.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1020",
+   "shipping": 5.95,
+   "subtotal": 27,
+   "order_date": "2026-10-16",
+   "customer_id": "C-0002",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 41,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1021",
+   "shipping": 0,
+   "subtotal": 41,
+   "order_date": "2026-10-17",
+   "customer_id": "C-0008",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 66,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1022",
+   "shipping": 0,
+   "subtotal": 66,
+   "order_date": "2026-10-18",
+   "customer_id": "C-0024",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 58.5,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1023",
+   "shipping": 0,
+   "subtotal": 58.5,
+   "order_date": "2026-10-19",
+   "customer_id": "C-0003",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 145.5,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1024",
+   "shipping": 18,
+   "subtotal": 127.5,
+   "order_date": "2026-10-21",
+   "customer_id": null,
+   "wholesale_account_id": "W-005"
+  },
+  {
+   "total": 127.8,
+   "status": "delivered",
+   "channel": "wholesale",
+   "order_id": "EV-1025",
+   "shipping": 18,
+   "subtotal": 109.8,
+   "order_date": "2026-10-22",
+   "customer_id": null,
+   "wholesale_account_id": "W-004"
+  },
+  {
+   "total": 25.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1026",
+   "shipping": 5.95,
+   "subtotal": 20,
+   "order_date": "2026-10-28",
+   "customer_id": "C-0027",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 15.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1027",
+   "shipping": 5.95,
+   "subtotal": 9.5,
+   "order_date": "2026-10-29",
+   "customer_id": "C-0004",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 40.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1028",
+   "shipping": 5.95,
+   "subtotal": 35,
+   "order_date": "2026-10-29",
+   "customer_id": "C-0015",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 29.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1029",
+   "shipping": 5.95,
+   "subtotal": 24,
+   "order_date": "2026-10-31",
+   "customer_id": "C-0009",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 27.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1030",
+   "shipping": 5.95,
+   "subtotal": 21.5,
+   "order_date": "2026-10-31",
+   "customer_id": "C-0012",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 50.5,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1031",
+   "shipping": 0,
+   "subtotal": 50.5,
+   "order_date": "2026-11-05",
+   "customer_id": "C-0011",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 26.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1032",
+   "shipping": 5.95,
+   "subtotal": 21,
+   "order_date": "2026-11-09",
+   "customer_id": "C-0021",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 26.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1033",
+   "shipping": 5.95,
+   "subtotal": 20.5,
+   "order_date": "2026-11-09",
+   "customer_id": "C-0028",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 16.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1034",
+   "shipping": 5.95,
+   "subtotal": 11,
+   "order_date": "2026-11-10",
+   "customer_id": "C-0010",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 27.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1035",
+   "shipping": 5.95,
+   "subtotal": 22,
+   "order_date": "2026-11-10",
+   "customer_id": "C-0018",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 39.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1036",
+   "shipping": 5.95,
+   "subtotal": 34,
+   "order_date": "2026-11-10",
+   "customer_id": "C-0023",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 15.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1037",
+   "shipping": 5.95,
+   "subtotal": 9.5,
+   "order_date": "2026-11-10",
+   "customer_id": "C-0027",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 29.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1038",
+   "shipping": 5.95,
+   "subtotal": 24,
+   "order_date": "2026-11-16",
+   "customer_id": "C-0025",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 36.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1039",
+   "shipping": 5.95,
+   "subtotal": 30.5,
+   "order_date": "2026-11-17",
+   "customer_id": "C-0005",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 15.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1040",
+   "shipping": 5.95,
+   "subtotal": 9.5,
+   "order_date": "2026-11-18",
+   "customer_id": "C-0011",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 34.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1041",
+   "shipping": 5.95,
+   "subtotal": 28.5,
+   "order_date": "2026-11-19",
+   "customer_id": "C-0016",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 32.95,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1042",
+   "shipping": 5.95,
+   "subtotal": 27,
+   "order_date": "2026-11-19",
+   "customer_id": "C-0018",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 19.45,
+   "status": "delivered",
+   "channel": "web",
+   "order_id": "EV-1043",
+   "shipping": 5.95,
+   "subtotal": 13.5,
+   "order_date": "2026-11-20",
+   "customer_id": "C-0011",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 40.95,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1044",
+   "shipping": 5.95,
+   "subtotal": 35,
+   "order_date": "2026-11-23",
+   "customer_id": "C-0014",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 39.45,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1045",
+   "shipping": 5.95,
+   "subtotal": 33.5,
+   "order_date": "2026-11-24",
+   "customer_id": "C-0016",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 32.95,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1046",
+   "shipping": 5.95,
+   "subtotal": 27,
+   "order_date": "2026-11-25",
+   "customer_id": "C-0001",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 20.95,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1047",
+   "shipping": 5.95,
+   "subtotal": 15,
+   "order_date": "2026-11-25",
+   "customer_id": "C-0026",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 19.45,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1048",
+   "shipping": 5.95,
+   "subtotal": 13.5,
+   "order_date": "2026-11-26",
+   "customer_id": "C-0025",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 138,
+   "status": "shipped",
+   "channel": "wholesale",
+   "order_id": "EV-1049",
+   "shipping": 18,
+   "subtotal": 120,
+   "order_date": "2026-11-26",
+   "customer_id": null,
+   "wholesale_account_id": "W-005"
+  },
+  {
+   "total": 16.45,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1050",
+   "shipping": 5.95,
+   "subtotal": 10.5,
+   "order_date": "2026-11-27",
+   "customer_id": "C-0015",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 25.95,
+   "status": "shipped",
+   "channel": "web",
+   "order_id": "EV-1051",
+   "shipping": 5.95,
+   "subtotal": 20,
+   "order_date": "2026-11-28",
+   "customer_id": "C-0010",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 43.95,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1052",
+   "shipping": 5.95,
+   "subtotal": 38,
+   "order_date": "2026-11-30",
+   "customer_id": "C-0010",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 24.95,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1053",
+   "shipping": 5.95,
+   "subtotal": 19,
+   "order_date": "2026-12-01",
+   "customer_id": "C-0020",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 28.95,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1054",
+   "shipping": 5.95,
+   "subtotal": 23,
+   "order_date": "2026-12-01",
+   "customer_id": "C-0020",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 27.95,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1055",
+   "shipping": 5.95,
+   "subtotal": 22,
+   "order_date": "2026-12-02",
+   "customer_id": "C-0020",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 19.45,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1056",
+   "shipping": 5.95,
+   "subtotal": 13.5,
+   "order_date": "2026-12-02",
+   "customer_id": "C-0025",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 27.45,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1057",
+   "shipping": 5.95,
+   "subtotal": 21.5,
+   "order_date": "2026-12-02",
+   "customer_id": "C-0026",
+   "wholesale_account_id": null
+  },
+  {
+   "total": 16.95,
+   "status": "processing",
+   "channel": "web",
+   "order_id": "EV-1058",
+   "shipping": 5.95,
+   "subtotal": 11,
+   "order_date": "2026-12-02",
+   "customer_id": "C-0026",
+   "wholesale_account_id": null
+  }
+ ],
+ "order_items": [
+  {
+   "order_id": "EV-1001",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1002",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 6,
+   "unit_price": 6.3,
+   "line_total": 37.8
+  },
+  {
+   "order_id": "EV-1002",
+   "line_no": 2,
+   "sku": "EV-YB-5",
+   "quantity": 12,
+   "unit_price": 7.2,
+   "line_total": 86.4
+  },
+  {
+   "order_id": "EV-1003",
+   "line_no": 1,
+   "sku": "EV-YB-5",
+   "quantity": 1,
+   "unit_price": 12,
+   "line_total": 12
+  },
+  {
+   "order_id": "EV-1003",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1004",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 2,
+   "unit_price": 11,
+   "line_total": 22
+  },
+  {
+   "order_id": "EV-1005",
+   "line_no": 1,
+   "sku": "EV-RC-5",
+   "quantity": 12,
+   "unit_price": 9,
+   "line_total": 108
+  },
+  {
+   "order_id": "EV-1005",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 6,
+   "unit_price": 8.1,
+   "line_total": 48.6
+  },
+  {
+   "order_id": "EV-1005",
+   "line_no": 3,
+   "sku": "EV-YB-5",
+   "quantity": 12,
+   "unit_price": 7.2,
+   "line_total": 86.4
+  },
+  {
+   "order_id": "EV-1005",
+   "line_no": 4,
+   "sku": "EV-SC-5",
+   "quantity": 6,
+   "unit_price": 6.3,
+   "line_total": 37.8
+  },
+  {
+   "order_id": "EV-1006",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1006",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1007",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 6,
+   "unit_price": 6.3,
+   "line_total": 37.8
+  },
+  {
+   "order_id": "EV-1007",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 12,
+   "unit_price": 8.1,
+   "line_total": 97.2
+  },
+  {
+   "order_id": "EV-1007",
+   "line_no": 3,
+   "sku": "EV-MH-5",
+   "quantity": 6,
+   "unit_price": 6.6,
+   "line_total": 39.6
+  },
+  {
+   "order_id": "EV-1007",
+   "line_no": 4,
+   "sku": "EV-CJ-5",
+   "quantity": 6,
+   "unit_price": 5.7,
+   "line_total": 34.2
+  },
+  {
+   "order_id": "EV-1008",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 2,
+   "unit_price": 10.5,
+   "line_total": 21
+  },
+  {
+   "order_id": "EV-1009",
+   "line_no": 1,
+   "sku": "EV-YB-5",
+   "quantity": 1,
+   "unit_price": 12,
+   "line_total": 12
+  },
+  {
+   "order_id": "EV-1010",
+   "line_no": 1,
+   "sku": "EV-YB-5",
+   "quantity": 24,
+   "unit_price": 6,
+   "line_total": 144
+  },
+  {
+   "order_id": "EV-1010",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 6,
+   "unit_price": 5.5,
+   "line_total": 33
+  },
+  {
+   "order_id": "EV-1011",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1011",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1012",
+   "line_no": 1,
+   "sku": "EV-RC-5",
+   "quantity": 2,
+   "unit_price": 15,
+   "line_total": 30
+  },
+  {
+   "order_id": "EV-1012",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 3,
+   "unit_price": 11,
+   "line_total": 33
+  },
+  {
+   "order_id": "EV-1013",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 12,
+   "unit_price": 8.1,
+   "line_total": 97.2
+  },
+  {
+   "order_id": "EV-1013",
+   "line_no": 2,
+   "sku": "EV-YB-5",
+   "quantity": 6,
+   "unit_price": 7.2,
+   "line_total": 43.2
+  },
+  {
+   "order_id": "EV-1013",
+   "line_no": 3,
+   "sku": "EV-CJ-5",
+   "quantity": 6,
+   "unit_price": 5.7,
+   "line_total": 34.2
+  },
+  {
+   "order_id": "EV-1014",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 6,
+   "unit_price": 5.7,
+   "line_total": 34.2
+  },
+  {
+   "order_id": "EV-1014",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 6,
+   "unit_price": 6.6,
+   "line_total": 39.6
+  },
+  {
+   "order_id": "EV-1014",
+   "line_no": 3,
+   "sku": "EV-GG-5",
+   "quantity": 12,
+   "unit_price": 8.1,
+   "line_total": 97.2
+  },
+  {
+   "order_id": "EV-1014",
+   "line_no": 4,
+   "sku": "EV-RC-5",
+   "quantity": 12,
+   "unit_price": 9,
+   "line_total": 108
+  },
+  {
+   "order_id": "EV-1015",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1016",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1016",
+   "line_no": 2,
+   "sku": "EV-CJ-5",
+   "quantity": 2,
+   "unit_price": 9.5,
+   "line_total": 19
+  },
+  {
+   "order_id": "EV-1017",
+   "line_no": 1,
+   "sku": "EV-RC-5",
+   "quantity": 1,
+   "unit_price": 15,
+   "line_total": 15
+  },
+  {
+   "order_id": "EV-1018",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1018",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1019",
+   "line_no": 1,
+   "sku": "EV-YB-5",
+   "quantity": 12,
+   "unit_price": 7.2,
+   "line_total": 86.4
+  },
+  {
+   "order_id": "EV-1019",
+   "line_no": 2,
+   "sku": "EV-CJ-5",
+   "quantity": 6,
+   "unit_price": 5.7,
+   "line_total": 34.2
+  },
+  {
+   "order_id": "EV-1019",
+   "line_no": 3,
+   "sku": "EV-MH-5",
+   "quantity": 6,
+   "unit_price": 6.6,
+   "line_total": 39.6
+  },
+  {
+   "order_id": "EV-1019",
+   "line_no": 4,
+   "sku": "EV-SC-5",
+   "quantity": 12,
+   "unit_price": 6.3,
+   "line_total": 75.6
+  },
+  {
+   "order_id": "EV-1020",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 2,
+   "unit_price": 13.5,
+   "line_total": 27
+  },
+  {
+   "order_id": "EV-1021",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 2,
+   "unit_price": 9.5,
+   "line_total": 19
+  },
+  {
+   "order_id": "EV-1021",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 2,
+   "unit_price": 11,
+   "line_total": 22
+  },
+  {
+   "order_id": "EV-1022",
+   "line_no": 1,
+   "sku": "EV-RC-5",
+   "quantity": 3,
+   "unit_price": 15,
+   "line_total": 45
+  },
+  {
+   "order_id": "EV-1022",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 2,
+   "unit_price": 10.5,
+   "line_total": 21
+  },
+  {
+   "order_id": "EV-1023",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1023",
+   "line_no": 2,
+   "sku": "EV-RC-5",
+   "quantity": 3,
+   "unit_price": 15,
+   "line_total": 45
+  },
+  {
+   "order_id": "EV-1024",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 18,
+   "unit_price": 5.25,
+   "line_total": 94.5
+  },
+  {
+   "order_id": "EV-1024",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 6,
+   "unit_price": 5.5,
+   "line_total": 33
+  },
+  {
+   "order_id": "EV-1025",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 6,
+   "unit_price": 5.7,
+   "line_total": 34.2
+  },
+  {
+   "order_id": "EV-1025",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 12,
+   "unit_price": 6.3,
+   "line_total": 75.6
+  },
+  {
+   "order_id": "EV-1026",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1026",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1027",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1028",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1028",
+   "line_no": 2,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1028",
+   "line_no": 3,
+   "sku": "EV-RC-5",
+   "quantity": 1,
+   "unit_price": 15,
+   "line_total": 15
+  },
+  {
+   "order_id": "EV-1029",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1029",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1030",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1030",
+   "line_no": 2,
+   "sku": "EV-YB-5",
+   "quantity": 1,
+   "unit_price": 12,
+   "line_total": 12
+  },
+  {
+   "order_id": "EV-1031",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1031",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 2,
+   "unit_price": 11,
+   "line_total": 22
+  },
+  {
+   "order_id": "EV-1031",
+   "line_no": 3,
+   "sku": "EV-RC-5",
+   "quantity": 1,
+   "unit_price": 15,
+   "line_total": 15
+  },
+  {
+   "order_id": "EV-1032",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 2,
+   "unit_price": 10.5,
+   "line_total": 21
+  },
+  {
+   "order_id": "EV-1033",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1033",
+   "line_no": 2,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1034",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1035",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 2,
+   "unit_price": 11,
+   "line_total": 22
+  },
+  {
+   "order_id": "EV-1036",
+   "line_no": 1,
+   "sku": "EV-RC-5",
+   "quantity": 1,
+   "unit_price": 15,
+   "line_total": 15
+  },
+  {
+   "order_id": "EV-1036",
+   "line_no": 2,
+   "sku": "EV-CJ-5",
+   "quantity": 2,
+   "unit_price": 9.5,
+   "line_total": 19
+  },
+  {
+   "order_id": "EV-1037",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1038",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1038",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1039",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1039",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 2,
+   "unit_price": 10.5,
+   "line_total": 21
+  },
+  {
+   "order_id": "EV-1040",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1041",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 3,
+   "unit_price": 9.5,
+   "line_total": 28.5
+  },
+  {
+   "order_id": "EV-1042",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 2,
+   "unit_price": 13.5,
+   "line_total": 27
+  },
+  {
+   "order_id": "EV-1043",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1044",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1044",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1044",
+   "line_no": 3,
+   "sku": "EV-YB-5",
+   "quantity": 1,
+   "unit_price": 12,
+   "line_total": 12
+  },
+  {
+   "order_id": "EV-1045",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1045",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1045",
+   "line_no": 3,
+   "sku": "EV-YB-5",
+   "quantity": 1,
+   "unit_price": 12,
+   "line_total": 12
+  },
+  {
+   "order_id": "EV-1046",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 2,
+   "unit_price": 13.5,
+   "line_total": 27
+  },
+  {
+   "order_id": "EV-1047",
+   "line_no": 1,
+   "sku": "EV-RC-5",
+   "quantity": 1,
+   "unit_price": 15,
+   "line_total": 15
+  },
+  {
+   "order_id": "EV-1048",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1049",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 12,
+   "unit_price": 5.25,
+   "line_total": 63
+  },
+  {
+   "order_id": "EV-1049",
+   "line_no": 2,
+   "sku": "EV-CJ-5",
+   "quantity": 12,
+   "unit_price": 4.75,
+   "line_total": 57
+  },
+  {
+   "order_id": "EV-1050",
+   "line_no": 1,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1051",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 1,
+   "unit_price": 9.5,
+   "line_total": 9.5
+  },
+  {
+   "order_id": "EV-1051",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1052",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1052",
+   "line_no": 2,
+   "sku": "EV-GG-5",
+   "quantity": 2,
+   "unit_price": 13.5,
+   "line_total": 27
+  },
+  {
+   "order_id": "EV-1053",
+   "line_no": 1,
+   "sku": "EV-CJ-5",
+   "quantity": 2,
+   "unit_price": 9.5,
+   "line_total": 19
+  },
+  {
+   "order_id": "EV-1054",
+   "line_no": 1,
+   "sku": "EV-YB-5",
+   "quantity": 1,
+   "unit_price": 12,
+   "line_total": 12
+  },
+  {
+   "order_id": "EV-1054",
+   "line_no": 2,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1055",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 2,
+   "unit_price": 11,
+   "line_total": 22
+  },
+  {
+   "order_id": "EV-1056",
+   "line_no": 1,
+   "sku": "EV-GG-5",
+   "quantity": 1,
+   "unit_price": 13.5,
+   "line_total": 13.5
+  },
+  {
+   "order_id": "EV-1057",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  },
+  {
+   "order_id": "EV-1057",
+   "line_no": 2,
+   "sku": "EV-SC-5",
+   "quantity": 1,
+   "unit_price": 10.5,
+   "line_total": 10.5
+  },
+  {
+   "order_id": "EV-1058",
+   "line_no": 1,
+   "sku": "EV-MH-5",
+   "quantity": 1,
+   "unit_price": 11,
+   "line_total": 11
+  }
+ ],
+ "wholesale_accounts": [
+  {
+   "city": "Austin",
+   "tier": "Restaurant",
+   "state": "TX",
+   "status": "approved",
+   "account_id": "W-001",
+   "applied_at": "2026-08-03",
+   "reviewed_at": "2026-08-06",
+   "review_notes": null,
+   "business_name": "Copper Kettle Kitchen",
+   "business_type": "Restaurant",
+   "contact_email": "buyer@copperkettle.example",
+   "contact_last_name": "Whitfield",
+   "contact_first_name": "Dana"
+  },
+  {
+   "city": "Asheville",
+   "tier": "Shop",
+   "state": "NC",
+   "status": "approved",
+   "account_id": "W-002",
+   "applied_at": "2026-08-19",
+   "reviewed_at": "2026-08-24",
+   "review_notes": null,
+   "business_name": "Little Fox Provisions",
+   "business_type": "Specialty shop",
+   "contact_email": "orders@littlefox.example",
+   "contact_last_name": "Dubois",
+   "contact_first_name": "Marguerite"
+  },
+  {
+   "city": "Tucson",
+   "tier": "Restaurant",
+   "state": "AZ",
+   "status": "approved",
+   "account_id": "W-003",
+   "applied_at": "2026-09-02",
+   "reviewed_at": "2026-09-04",
+   "review_notes": null,
+   "business_name": "Third Street Taqueria",
+   "business_type": "Restaurant",
+   "contact_email": "luis@thirdstreet.example",
+   "contact_last_name": "Herrera",
+   "contact_first_name": "Luis"
+  },
+  {
+   "city": "Providence",
+   "tier": "Restaurant",
+   "state": "RI",
+   "status": "approved",
+   "account_id": "W-004",
+   "applied_at": "2026-09-21",
+   "reviewed_at": "2026-09-25",
+   "review_notes": null,
+   "business_name": "Harbor Light Oyster Bar",
+   "business_type": "Restaurant",
+   "contact_email": "kitchen@harborlight.example",
+   "contact_last_name": "Marsh",
+   "contact_first_name": "Colin"
+  },
+  {
+   "city": "Madison",
+   "tier": "Shop",
+   "state": "WI",
+   "status": "approved",
+   "account_id": "W-005",
+   "applied_at": "2026-10-07",
+   "reviewed_at": "2026-10-12",
+   "review_notes": null,
+   "business_name": "Maple and Rye Market",
+   "business_type": "Specialty shop",
+   "contact_email": "helen@mapleandrye.example",
+   "contact_last_name": "Sorensen",
+   "contact_first_name": "Helen"
+  },
+  {
+   "city": "Boise",
+   "tier": "Shop",
+   "state": "ID",
+   "status": "pending",
+   "account_id": "W-006",
+   "applied_at": "2026-11-24",
+   "reviewed_at": null,
+   "review_notes": null,
+   "business_name": "Juniper Hill Grocer",
+   "business_type": "Grocer",
+   "contact_email": "pedro@juniperhill.example",
+   "contact_last_name": "Castillo",
+   "contact_first_name": "Pedro"
+  },
+  {
+   "city": "Nashville",
+   "tier": "Restaurant",
+   "state": "TN",
+   "status": "pending",
+   "account_id": "W-007",
+   "applied_at": "2026-11-29",
+   "reviewed_at": null,
+   "review_notes": null,
+   "business_name": "The Salted Pig BBQ",
+   "business_type": "Restaurant",
+   "contact_email": "rae@saltedpig.example",
+   "contact_last_name": "Kincaid",
+   "contact_first_name": "Rae"
+  },
+  {
+   "city": "Portland",
+   "tier": "Restaurant",
+   "state": "OR",
+   "status": "rejected",
+   "account_id": "W-008",
+   "applied_at": "2026-10-15",
+   "reviewed_at": "2026-10-18",
+   "review_notes": "Below minimum order size for tier",
+   "business_name": "Marigold Cafe",
+   "business_type": "Cafe",
+   "contact_email": "tess@marigoldcafe.example",
+   "contact_last_name": "Lindgren",
+   "contact_first_name": "Tess"
+  }
+ ],
+ "subscriptions": [
+  {
+   "subscription_id": "S-005",
+   "customer_id": "C-0011",
+   "plan_id": "PLAN-02",
+   "status": "active",
+   "started_on": "2026-11-01",
+   "next_ship_date": "2026-12-26",
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-008",
+   "customer_id": "C-0014",
+   "plan_id": "PLAN-02",
+   "status": "paused",
+   "started_on": "2026-10-21",
+   "next_ship_date": null,
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-002",
+   "customer_id": "C-0028",
+   "plan_id": "PLAN-01",
+   "status": "active",
+   "started_on": "2026-10-04",
+   "next_ship_date": "2026-12-19",
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-006",
+   "customer_id": "C-0009",
+   "plan_id": "PLAN-02",
+   "status": "active",
+   "started_on": "2026-10-25",
+   "next_ship_date": "2026-12-24",
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-007",
+   "customer_id": "C-0020",
+   "plan_id": "PLAN-02",
+   "status": "active",
+   "started_on": "2026-09-27",
+   "next_ship_date": "2026-12-23",
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-010",
+   "customer_id": "C-0016",
+   "plan_id": "PLAN-02",
+   "status": "canceled",
+   "started_on": "2026-09-14",
+   "next_ship_date": null,
+   "canceled_on": "2026-11-04"
+  },
+  {
+   "subscription_id": "S-003",
+   "customer_id": "C-0004",
+   "plan_id": "PLAN-02",
+   "status": "active",
+   "started_on": "2026-10-03",
+   "next_ship_date": "2026-12-13",
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-009",
+   "customer_id": "C-0012",
+   "plan_id": "PLAN-01",
+   "status": "paused",
+   "started_on": "2026-09-04",
+   "next_ship_date": null,
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-004",
+   "customer_id": "C-0007",
+   "plan_id": "PLAN-01",
+   "status": "active",
+   "started_on": "2026-09-24",
+   "next_ship_date": "2026-12-23",
+   "canceled_on": null
+  },
+  {
+   "subscription_id": "S-001",
+   "customer_id": "C-0018",
+   "plan_id": "PLAN-01",
+   "status": "active",
+   "started_on": "2026-10-26",
+   "next_ship_date": "2026-12-18",
+   "canceled_on": null
+  }
+ ]
+}

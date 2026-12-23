@@ -27,7 +27,7 @@ export default function Checkout() {
           setError('Shipping settings are missing. Please contact us.');
           return;
         }
-        const map = Object.fromEntries(data.map((s) => [s.setting, Number(s.value)]));
+        const map = Object.fromEntries(data.map((s: { setting: string; value: number }) => [s.setting, Number(s.value)]));
         setSettings({ flat: map.retail_flat_shipping, threshold: map.retail_free_shipping_threshold });
       });
   }, []);

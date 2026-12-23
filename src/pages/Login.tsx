@@ -1,29 +1,16 @@
-import { useState } from 'react';
-import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { Flame } from 'lucide-react';
-import { useAuth } from '@/lib/auth';
+import { demoLogin, type DemoRole } from '@/lib/supabase';
+
+const choices: { role: DemoRole; label: string; to: string }[] = [
+  { role: 'customer', label: 'View as a shopper', to: '/account' },
+  { role: 'wholesale', label: 'View as a wholesale buyer', to: '/wholesale' },
+  { role: 'admin', label: 'View as the owner (admin)', to: '/admin' },
+];
 
 export default function Login() {
-  const { logIn } = useAuth();
   const navigate = useNavigate();
-  const from = (useLocation().state as { from?: string } | null)?.from ?? '/account';
-  const [email, setEmail] = useState('');
-  const [password, setPassword] = useState('');
-  const [error, setError] = useState<string | null>(null);
-  const [busy, setBusy] = useState(false);
-
-  async function submit(e: React.FormEvent) {
-    e.preventDefault();
-    setBusy(true);
-    setError(null);
-    const { error: err } = await logIn(email.trim(), password);
-    setBusy(false);
-    if (err) {
-      setError(err);
-      return;
-    }
-    navigate(from, { replace: true });
-  }
+  const from = (useLocation().state as { from?: string } | null)?.from;
 
   return (
     <div className="max-w-sm mx-auto mt-10">
@@ -33,25 +20,23 @@ export default function Login() {
             <Flame className="w-6 h-6 text-orange-500" />
           </span>
         </div>
-        <h1 className="text-2xl font-display font-semibold text-center mb-6">Welcome back</h1>
-        {error && <p className="mb-4 rounded-md bg-red-950/60 border border-red-800 text-red-200 px-3 py-2 text-sm">{error}</p>}
-        <form onSubmit={submit} className="space-y-4">
-          <div>
-            <label htmlFor="email">Email</label>
-            <input id="email" type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} className="w-full" />
-          </div>
-          <div>
-            <label htmlFor="password">Password</label>
-            <input id="password" type="password" required autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} className="w-full" />
-          </div>
-          <button type="submit" disabled={busy} className="btn-primary w-full">
-            {busy ? 'Logging in…' : 'Log in'}
-          </button>
-        </form>
-        <p className="mt-6 text-center text-sm text-stone-400">
-          New here?{' '}
-          <Link to="/signup" className="text-orange-400 hover:text-orange-300">Create an account</Link>
-        </p>
+        <h1 className="text-2xl font-display font-semibold text-center mb-2">Explore the demo</h1>
+        <p className="text-sm text-stone-400 text-center mb-6">No password needed. All people and orders are made up.</p>
+        <div className="space-y-3">
+          {choices.map((c) => (
+            <button
+              key={c.role}
+              type="button"
+              className="btn-primary w-full"
+              onClick={() => {
+                demoLogin(c.role);
+                navigate(from ?? c.to, { replace: true });
+              }}
+            >
+              {c.label}
+            </button>
+          ))}
+        </div>
       </div>
     </div>
   );

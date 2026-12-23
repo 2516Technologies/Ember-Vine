@@ -35,7 +35,7 @@ export default function OrderConfirmed() {
         <div className="flex justify-between text-stone-400"><span>Shipping</span><span>{Number(guest.shipping) === 0 ? 'Free' : formatUsd(Number(guest.shipping))}</span></div>
         <div className="flex justify-between font-semibold text-stone-100"><span>Total</span><span>{formatUsd(Number(guest.total))}</span></div>
       </div>
-      <p className="text-stone-300 mb-2">A confirmation email was sent to {guest.email}</p>
+      <p className="text-stone-300 mb-2">Demo order for {guest.email}. No email is sent.</p>
       <p className="text-xs text-stone-500 mb-8">This is a demo. No payment was taken.</p>
       <Link to="/shop" className="btn-primary">Keep shopping</Link>
     </div>
